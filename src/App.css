@@ -1,0 +1,10 @@
+.app {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.app__title {
+  font-size: 1.6rem;
+  color: #124a63;
+}
